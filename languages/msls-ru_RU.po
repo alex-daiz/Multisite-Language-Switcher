@@ -8,8 +8,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2011-11-03 10:59+0200\n"
-"Last-Translator: andreyv <jujav4ik@gmail.com>\n"
+"PO-Revision-Date: 2011-11-09 13:53+0100\n"
+"Last-Translator: Dennis Ploetner <re@lloc.de>\n"
 "Language-Team: \n"
 
 #: includes/MslsMetaBox.php:22
