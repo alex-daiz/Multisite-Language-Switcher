@@ -9,7 +9,7 @@
 /**
  * WP_Test_MslsCustomColumn
  */
-class WP_TestMslsCustomColumn extends WP_UnitTestCase {
+class WP_Test_MslsCustomColumn extends WP_UnitTestCase {
 
 	/**
 	 * SetUp initial settings
