@@ -9,7 +9,7 @@ class TestAttachmentsImporters extends MslsUnitTestCase {
 
 
 	public function testDetails(): void {
-		$obj = new AttachmentsImporters();
+		$test = new AttachmentsImporters();
 
 		$expected = (object) array(
 			'slug'      => 'attachments',
@@ -24,6 +24,6 @@ class TestAttachmentsImporters extends MslsUnitTestCase {
 			'selected'  => 'linking',
 		);
 
-		$this->assertEquals( $expected, $obj->details() );
+		$this->assertEquals( $expected, $test->details() );
 	}
 }
